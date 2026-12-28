@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <title>Duel berdua</title>
-
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 :root{color-scheme:light;--a:#ff8fc7;--b:#c8102e;--ink:#15143a;--bg:#fff}
@@ -103,7 +102,7 @@ h1{font-size:42px;line-height:1.05;font-weight:800}
 .xk{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;width:min(94vw,56vh,600px)}.xk button{background:var(--ink);color:#fff;border-radius:12px;min-height:50px;font-size:24px;font-weight:800;padding:0}
 .xd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;width:min(92vw,360px)}.xd button{padding:0;min-height:0;background:none}.xt{border-collapse:collapse;width:min(94vw,420px);font-size:15px;font-weight:600}.xt td,.xt th{border-bottom:1px solid #d6d3e6;padding:0 6px;height:29px;text-align:center}.xt td:first-child,.xt th:first-child{text-align:left}.xt button{background:#ffd60a;border-radius:8px;min-height:26px;width:100%;padding:0;font-size:15px;font-weight:700}
 .xs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(94vw,420px);height:104px;touch-action:none}.xs>div{display:grid;place-items:center;touch-action:none;cursor:grab}.xp{display:grid;gap:2px;pointer-events:none}.xp i{border-radius:4px}.xh{position:fixed;z-index:8;pointer-events:none}
-.xq{width:min(94vw,58vh,640px);display:block}.xw{width:min(96vw,82vh,860px);max-height:60vh}.xl{display:flex;gap:10px;align-items:center;justify-content:center;min-height:56px}.xo svg{width:46px;display:block}.xl button:disabled,.xm>.act:disabled{opacity:.35}.xn{font-size:15px;font-weight:600;margin:0}#rebut .hs p b{font-size:1.25em}#rebut .hs p{font-size:18px}@media(min-width:700px){#rebut .hs p{font-size:24px}}@media(min-aspect-ratio:1/1){#rebut .hs>button{font-size:clamp(15px,2.6vh,22px)!important;min-height:min(64px,13vh)!important}#rebut .hs+.bar,.hl .bar{border-bottom:0}}@media(min-aspect-ratio:1/1) and (max-height:500px){#rebut .hs p{font-size:16px}.hs{font-size:22px;gap:8px}.hs small{font-size:14px}}</style></head><body>
+.xq{width:min(94vw,58vh,640px);display:block}.xw{width:min(96vw,82vh,860px);max-height:60vh}.xl{display:flex;gap:10px;align-items:center;justify-content:center;min-height:56px}.xo svg{width:46px;display:block}.xl button:disabled,.xm>.act:disabled{opacity:.35}.xn{font-size:15px;font-weight:600;margin:0}#rebut .hs p b{font-size:1.25em}#rebut .hs p{font-size:18px}@media(min-width:700px){#rebut .hs p{font-size:24px}}@media(min-aspect-ratio:1/1){#rebut .hs>button{font-size:clamp(15px,2.6vh,22px)!important;min-height:min(64px,13vh)!important}#rebut .hs+.bar,.hl .bar{border-bottom:0}}@media(min-aspect-ratio:1/1) and (max-height:500px){#rebut .hs p{font-size:16px}.hs{font-size:22px;gap:8px}.hs small{font-size:14px}}#home #kat{display:flex;flex-wrap:wrap;gap:8px;padding:14px 0 4px;max-width:none}#kat button{min-height:44px;padding:6px 16px;border-radius:999px;border:2px solid #ffffff66;background:transparent;color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer}#kat button[aria-selected=true]{background:#fff;color:#15143a;border-color:#fff}#home div div{margin-inline:0;max-width:none}#menu h2{display:none!important}#menu [data-off]{display:none!important}@media(max-width:600px){#home #kat{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;width:calc(100% + 32px)}#kat button{flex:none}#home>svg{height:26%;min-height:170px}}</style></head><body>
 <section id="home">
 <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
 <path d="M0 230Q200 180 400 230V300H0z" fill="#c8102e"/>
@@ -114,6 +113,7 @@ h1{font-size:42px;line-height:1.05;font-weight:800}
 <path d="M205 30l-22 44h20l-12 40 36-54h-21l14-30z" fill="#ffd60a"/>
 </svg>
 <div><h1 id="ttl">Duel berdua</h1><p id="sub"></p><div class="sw" id="mode" role="group" aria-label="Jumlah pemain"><button data-m="0">Berdua</button><button data-m="1">Lawan komputer</button></div><div class="sw" id="lvl" role="group" aria-label="Tingkat komputer" hidden><button data-l="0">Mudah</button><button data-l="1">Sedang</button><button data-l="2">Susah</button></div>
+<div id="kat" role="tablist" aria-label="Jenis game"></div>
 <div id="menu">
 <h2>Kuis dan gertak</h2>
 <button data-g="ular">Ular tangga kuis<small>Jawab dulu baru jalan</small></button>
@@ -977,4 +977,6 @@ const setMode=()=>{N[0]=solo?'Komputer':'Pink';N[1]=solo?'Kamu':'Merah';$('ttl')
 document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{solo=+b.dataset.m;setMode()});document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lv=+b.dataset.l;setMode()});
 solo=st.get('solo')==='1'?1:0;lv=Math.min(2,Math.max(0,+(st.get('lv')??1)||0));tema=TM[st.get('tema')]?st.get('tema'):'umum';setMode();
 if(location.hash==='#uji')window.T={who,state:()=>({now,solo,lv,win:{four:fend,lima:gend,oth:O&&count(O),uend,mend,mt}})};
-}</script></body></html>
+}
+{const M=document.getElementById('menu'),K=document.getElementById('kat'),G=[];for(const e of M.children)e.tagName==='H2'?G.push([e.textContent,[]]):G[G.length-1][1].push(e);K.innerHTML=G.map((g,i)=>`<button role="tab" data-k="${i}">${g[0]}</button>`).join('');const go=n=>{G.forEach((g,i)=>g[1].forEach(b=>b.toggleAttribute('data-off',i!==n)));[...K.children].forEach((b,i)=>b.setAttribute('aria-selected',i===n));const b=K.children[n];K.scrollLeft=b.offsetLeft-K.offsetLeft-16;try{localStorage.setItem('duel-kat',n)}catch(e){}};K.onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.k)};let n=0;try{n=+localStorage.getItem('duel-kat')||0}catch(e){}go(G[n]?n:0)}
+</script></body></html>

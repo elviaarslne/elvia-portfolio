@@ -2,9 +2,9 @@
 <html lang="en" class="scroll-smooth">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Elvia Rosaline Heidy | Finance Systems for Small Teams</title>
-<meta name="description" content="Accounting student with SAP financial accounting training. I build finance and operations systems for small teams: dashboards, automated reports, and internal web apps.">
+<meta name="description" content="I build finance and operations systems for small teams: dashboards, automated reports, and web apps. Step inside two of them and click around.">
 
 <link rel="canonical" href="https://elvia-portfolio.vercel.app/">
 
@@ -12,7 +12,7 @@
 
 <!-- Open Graph -->
 <meta property="og:title" content="Elvia Rosaline Heidy | Finance Systems for Small Teams">
-<meta property="og:description" content="Accounting student with SAP financial accounting training. I build finance and operations systems for small teams: dashboards, automated reports, and internal web apps.">
+<meta property="og:description" content="I build finance and operations systems for small teams: dashboards, automated reports, and web apps. Step inside two of them and click around.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://elvia-portfolio.vercel.app/">
 <meta property="og:image" content="https://elvia-portfolio.vercel.app/og-image.jpg">
@@ -20,7 +20,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Elvia Rosaline Heidy | Finance Systems for Small Teams">
-<meta name="twitter:description" content="Accounting student with SAP financial accounting training. I build finance and operations systems for small teams: dashboards, automated reports, and internal web apps.">
+<meta name="twitter:description" content="I build finance and operations systems for small teams: dashboards, automated reports, and web apps. Step inside two of them and click around.">
 <meta name="twitter:image" content="https://elvia-portfolio.vercel.app/og-image.jpg">
 
 <script type="application/ld+json">
@@ -41,735 +41,82 @@
   }
 }
 </script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<!-- Known limitation: Tailwind is loaded via the CDN script for speed of iteration. This prints a production warning in the browser console and is not optimized for production traffic. Before serious traffic or paid ad spend hits this site, migrate to a Tailwind CLI build or a framework-based setup. -->
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          emerald: {
-            950: '#052e22',
-            900: '#0a3d2c',
-            800: '#0f4c3a',
-            700: '#136349',
-            600: '#177a5a',
-            500: '#1f9670',
-          },
-          cream: '#faf8f3',
-          paper: '#f5f2ea',
-        },
-        fontFamily: {
-          display: ['Poppins', 'sans-serif'],
-          body: ['Inter', 'sans-serif'],
-        },
-      },
-    },
-  }
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <style>
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Inter', sans-serif; background-color: #faf8f3; }
-  h1, h2, h3, .font-display { font-family: 'Poppins', sans-serif; }
-  .glass {
-    background: rgba(250, 248, 243, 0.75);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-  }
-  .fade-up {
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.6s ease, transform 0.6s ease;
-  }
-  .fade-up.visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  .badge {
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-  .badge:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 10px 24px -8px rgba(15, 76, 58, 0.25);
-  }
-  .card-hover {
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-  }
-  .card-hover:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 20px 40px -12px rgba(15, 76, 58, 0.18);
-  }
-  ::selection { background: #0f4c3a; color: #faf8f3; }
-  #mobile-menu { transition: max-height 0.35s ease, opacity 0.3s ease; }
-
-  /* Project gallery */
-  .gallery-frame {
-    aspect-ratio: 16 / 10;
-    background: #0a3d2c;
-  }
-  .gallery-frame img {
-    -webkit-user-select: none;
-    user-select: none;
-    -webkit-user-drag: none;
-  }
-  .gallery-arrow {
-    width: 2.75rem;
-    height: 2.75rem;
-    -webkit-tap-highlight-color: transparent;
-  }
-  @media (min-width: 768px) {
-    .gallery-frame { aspect-ratio: 16 / 9; }
-  }
-
-  /* Project tabs */
-  .tab-row {
-    scrollbar-width: none;
-  }
-  .tab-row::-webkit-scrollbar { display: none; }
-  .tab-btn {
-    white-space: nowrap;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .tab-panel { display: none; }
-  .tab-panel.active { display: block; }
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f3,#0c100e);--card:light-dark(#fff,#151b18);--ink:light-dark(#111a16,#edf2ef);--soft:light-dark(#5a6761,#9aa8a1);--line:light-dark(#e3e8e5,#26302b);--g:light-dark(#17724f,#6fd3a4);--deep:light-dark(#0d3a2b,#17573f);--tint:light-dark(#e7f2ec,#1b2a23);--sh:light-dark(0 1px 2px #0d3a2b0a,0 0 0 1px #26302b),light-dark(0 12px 32px -18px #0d3a2b30,0 0 #0000)}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}[hidden]{display:none!important}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}h1,h2,h3{font-weight:600;letter-spacing:-.025em;text-wrap:balance}h1{font-size:clamp(28px,3vw,38px);line-height:1.12}h2{font-size:20px;line-height:1.3}h3{font-size:16px;line-height:1.35;letter-spacing:-.01em}
+a{color:inherit}img{display:block;max-width:100%;height:auto}button{font:inherit;color:inherit;cursor:pointer}.k{color:var(--soft)}:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.side{position:fixed;inset:0 auto 0 0;width:248px;background:var(--card);border-right:1px solid var(--line);padding:30px 18px 24px;display:flex;flex-direction:column;z-index:5}.nama{padding:0 12px;text-decoration:none;font-weight:600;letter-spacing:-.02em;line-height:1.3;font-size:17px}.nama span{display:block;font-weight:400;color:var(--soft);font-size:14px;letter-spacing:0}
+nav{display:grid;gap:4px;margin-top:32px}nav a{display:flex;gap:12px;align-items:center;min-height:44px;padding:0 12px;border-radius:12px;text-decoration:none;color:var(--soft);font-weight:500;font-size:15px}nav a:hover{color:var(--ink)}nav a[aria-current]{background:var(--tint);color:var(--g)}nav svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.lang{margin-top:auto;display:inline-flex;align-self:flex-start;margin-left:8px;background:var(--bg);border-radius:99px;padding:3px}.lang button{border:0;background:none;min-width:48px;min-height:38px;border-radius:99px;font-size:14px;font-weight:500;color:var(--soft)}.lang [aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+main{margin-left:248px;padding:40px clamp(24px,4vw,56px);min-height:100vh;max-width:1420px;display:flex;flex-direction:column}
+.kep{margin-bottom:26px}.kep p{color:var(--soft);margin-top:8px;max-width:62ch}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 20px;border-radius:99px;border:0;background:var(--card);box-shadow:var(--sh);font-weight:500;font-size:15px;text-decoration:none;transition:translate .15s}.b:hover{translate:0 -1px}.b.u{background:var(--deep);color:#fff}.b svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.home{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(30px,4vw,64px);align-items:center;margin:auto 0}.home h1{font-size:clamp(36px,4.1vw,58px);line-height:1.04;letter-spacing:-.04em}.home p{margin:20px 0 28px;font-size:18px;color:var(--soft);max-width:44ch}.home small{display:block;margin-top:28px;font-size:14px;color:var(--soft)}
+.win{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 40px 80px -40px #0d3a2b66;position:relative;display:block;text-decoration:none}.bar{height:38px;display:flex;align-items:center;gap:6px;padding:0 14px;border-bottom:1px solid var(--line)}.bar i{width:10px;height:10px;border-radius:9px;background:var(--line)}.bar span{margin:auto;font-size:13px;color:var(--soft);translate:-20px}
+.win .ov{position:absolute;inset:38px 0 0;display:grid;place-items:center;background:linear-gradient(#0d3a2b00 30%,#0d3a2b8c)}.win:hover .b{translate:0 -2px}
+.gr{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.pr{background:var(--card);border-radius:20px;box-shadow:var(--sh);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:translate .2s}.pr:hover{translate:0 -3px}.pr figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:var(--tint);border-bottom:1px solid var(--line)}.pr img{width:100%;height:100%;object-fit:cover;object-position:0 0}.pr div{padding:16px 18px 18px}.pr p{font-size:14px;color:var(--soft);margin-top:4px}
+.tb{display:flex;gap:8px;margin-bottom:22px;overflow-x:auto;scrollbar-width:none;padding:3px}.tb button{flex:none;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:var(--card);box-shadow:var(--sh);font-weight:500;font-size:15px}.tb [aria-pressed=true]{background:var(--deep);color:#fff}
+.dk{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;margin-bottom:16px}.dk .tb{margin:0}.back{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);text-decoration:none;font-size:15px;font-weight:500;gap:8px}.back:hover{color:var(--ink)}
+.demo{height:max(440px,calc(100vh - 262px));position:relative}.demo .win{height:100%;margin:auto}.demo .isi{position:absolute;inset:38px 0 0;overflow:hidden;background:var(--bg)}.demo iframe{border:0;transform-origin:0 0;display:block;background:#fff}.demo.hp .win{width:390px;border-radius:32px}
+.coba{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--soft);margin-top:14px}.coba b{color:var(--ink);font-weight:500}
+.ks{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);align-items:start}.ks .big{background:var(--card);border-radius:18px;box-shadow:var(--sh);overflow:hidden;height:min(56vh,520px);display:grid;place-items:center}.ks .big img{width:100%;height:100%;object-fit:contain}.th{display:flex;gap:10px;margin-top:12px;overflow-x:auto;padding:3px}.th button{flex:none;width:92px;height:60px;padding:0;border:0;border-radius:10px;overflow:hidden;opacity:.6;box-shadow:0 0 0 1px var(--line)}.th [aria-pressed=true]{opacity:1;box-shadow:0 0 0 2px var(--g)}.th img{width:100%;height:100%;object-fit:cover;object-position:0 0}
+.tx h3{margin:20px 0 4px}.tx h3:first-child{margin-top:0}.tx p{color:var(--soft)}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}.chips span{font-size:14px;padding:5px 12px;border-radius:99px;background:var(--tint);color:var(--g);font-weight:500}
+.kt{background:var(--card);border-radius:20px;box-shadow:var(--sh);padding:24px}.kt.g{background:var(--deep);color:#fff}.kt.g p,.kt.g li{color:#c4ded2}.kt p,.kt li{color:var(--soft)}.kt ul{margin-top:14px;display:grid;gap:9px}.kt li{padding-left:22px;position:relative}.kt li::before{content:"";position:absolute;left:3px;top:8px;width:9px;height:5px;border:solid currentColor;border-width:0 0 1.8px 1.8px;rotate:-45deg}.kt h2{margin-bottom:6px}
+.jl{display:grid;gap:14px;max-width:920px}.jl .kt{display:grid;grid-template-columns:190px 1fr;gap:6px 28px}.jl .kt>p{font-size:15px}.dua{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:920px}
+footer{margin-top:auto;padding-top:30px;font-size:14px;color:var(--soft)}
+@media(max-width:1180px) and (min-width:900px){.gr{grid-template-columns:1fr 1fr}}
+@media(max-width:899px){.side{inset:0 0 auto;width:auto;z-index:6;height:60px;flex-direction:row;align-items:center;justify-content:space-between;padding:0 16px;border:0;border-bottom:1px solid var(--line)}.nama{padding:0;font-size:16px}.nama span{display:none}.lang{margin:0;align-self:center}nav{position:fixed;inset:auto 0 0;margin:0;background:var(--card);border-top:1px solid var(--line);grid-template-columns:repeat(5,1fr);gap:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}nav a{flex-direction:column;gap:3px;justify-content:center;font-size:12px;padding:0;min-height:52px}nav a[aria-current]{background:none}main{margin:0;padding:88px 18px 104px}.home{grid-template-columns:1fr;margin:0;gap:30px}.home h1{font-size:clamp(34px,9.4vw,52px)}.home p{margin:14px 0 22px;font-size:17px}.home small{display:none}.gr{grid-template-columns:1fr 1fr}.ks{grid-template-columns:1fr}.ks .big{height:auto;max-height:46vh}.ks .big img{max-height:46vh}}
+@media(max-width:600px){.gr{grid-template-columns:1fr;gap:12px}.gr.pj .pr{flex-direction:row;align-items:center}.gr.pj .pr figure{width:112px;aspect-ratio:1;flex:none;border:0;border-right:1px solid var(--line)}.gr.pj .pr div{padding:12px 14px}.jl .kt,.dua{grid-template-columns:1fr}.kt{padding:20px}.dk .tb{display:none}.demo{height:max(380px,calc(100svh - 372px))}.demo .win{border-radius:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
-<body class="text-emerald-950 antialiased">
-
-<!-- ============ NAVIGATION ============ -->
-<header class="fixed top-0 inset-x-0 z-50 glass border-b border-emerald-900/10">
-  <nav class="max-w-6xl mx-auto px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
-    <a href="#home" class="font-display font-bold text-lg md:text-xl tracking-tight text-emerald-900">
-      Elvia Rosaline Heidy
-    </a>
-
-    <div class="hidden md:flex items-center gap-8 text-sm font-medium text-emerald-900/80">
-      <a href="#work" class="hover:text-emerald-700 transition-colors">Work</a>
-      <a href="#experience" class="hover:text-emerald-700 transition-colors">Experience</a>
-      <a href="#skills" class="hover:text-emerald-700 transition-colors">Skills</a>
-      <a href="#contact" class="ml-2 inline-flex items-center gap-2 bg-emerald-900 text-cream px-5 py-2.5 rounded-full font-semibold hover:bg-emerald-800 transition-colors">
-        Get in Touch
-      </a>
-    </div>
-
-    <button id="menu-btn" aria-label="Toggle menu" aria-expanded="false" class="md:hidden flex items-center justify-center w-10 h-10 rounded-full hover:bg-emerald-900/5">
-      <svg id="icon-open" class="w-6 h-6 text-emerald-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
-      </svg>
-      <svg id="icon-close" class="hidden w-6 h-6 text-emerald-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-      </svg>
-    </button>
-  </nav>
-
-  <div id="mobile-menu" class="md:hidden overflow-hidden max-h-0 opacity-0">
-    <div class="px-6 pb-6 pt-2 flex flex-col gap-1 text-emerald-900/90 font-medium border-t border-emerald-900/10">
-      <a href="#work" class="nav-link py-3 border-b border-emerald-900/5">Work</a>
-      <a href="#experience" class="nav-link py-3 border-b border-emerald-900/5">Experience</a>
-      <a href="#skills" class="nav-link py-3 border-b border-emerald-900/5">Skills</a>
-      <a href="#contact" class="nav-link mt-3 text-center bg-emerald-900 text-cream px-5 py-3 rounded-full font-semibold">Get in Touch</a>
-    </div>
-  </div>
-</header>
-
-<!-- ============ HERO ============ -->
-<section id="home" class="relative pt-32 pb-16 md:pt-44 md:pb-20 px-6 lg:px-8 overflow-hidden">
-  <div class="absolute -top-24 -right-24 w-96 h-96 bg-emerald-700/10 rounded-full blur-3xl"></div>
-  <div class="absolute top-40 -left-32 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl"></div>
-
-  <div class="relative max-w-6xl mx-auto">
-    <div class="max-w-3xl fade-up">
-      <p class="text-emerald-700 font-semibold tracking-wide uppercase text-xs mb-4">Elvia Rosaline Heidy &middot; Accounting &times; Systems</p>
-      <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-tight text-emerald-950">
-        Finance systems small teams actually use.
-      </h1>
-
-      <p class="mt-6 text-lg md:text-xl text-emerald-900/70 leading-relaxed max-w-xl">
-        I know how the books work, and I can build the tool. That means dashboards, automated reports, and internal apps that replace scattered spreadsheets.
-      </p>
-
-      <p class="mt-5 text-sm font-medium text-emerald-900/60">
-        Accounting Student &middot; Singapore Taxation (SCAQ), Pass with Merit &middot; ISCA Global Talent Programme Finalist
-      </p>
-
-      <div class="mt-9 flex flex-wrap items-center gap-4">
-        <a href="#work" class="inline-flex items-center gap-2 bg-emerald-900 text-cream px-7 py-3.5 rounded-full font-semibold shadow-lg shadow-emerald-900/20 hover:bg-emerald-800 hover:-translate-y-0.5 transition-all">
-          View Projects
-          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" /></svg>
-        </a>
-        <a href="#contact" class="inline-flex items-center gap-2 border border-emerald-900/20 text-emerald-900 px-7 py-3.5 rounded-full font-semibold hover:bg-emerald-900/5 transition-colors">
-          Get in Touch
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ WHAT I BUILD ============ -->
-<section id="build" class="py-14 md:py-20 px-6 lg:px-8 border-y border-emerald-900/10 bg-paper">
-  <div class="max-w-6xl mx-auto">
-    <div class="max-w-2xl mb-8 md:mb-10 fade-up">
-      <h2 class="font-display font-bold text-2xl md:text-3xl text-emerald-950 leading-tight">What I Build</h2>
-      <p class="mt-2 text-emerald-900/65 leading-relaxed text-sm md:text-base">One main thing, and two that support it.</p>
-    </div>
-
-    <div class="grid lg:grid-cols-5 gap-4 md:gap-5">
-      <div class="fade-up lg:col-span-3 bg-emerald-950 text-cream rounded-2xl p-7 md:p-9">
-        <h3 class="font-display font-bold text-xl md:text-2xl leading-snug">Finance &amp; operations systems</h3>
-        <p class="mt-3 text-cream/75 leading-relaxed">For teams that have outgrown their spreadsheets but don't need a big ERP.</p>
-        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-3 text-sm text-cream/85 leading-relaxed">
-          <li class="flex gap-2.5"><svg class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg><span>Dashboards that show where the money is</span></li>
-          <li class="flex gap-2.5"><svg class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg><span>Reports that fill themselves in</span></li>
-          <li class="flex gap-2.5"><svg class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg><span>Internal web apps with roles and approvals</span></li>
-          <li class="flex gap-2.5"><svg class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg><span>Import from old sheets, export back to Excel</span></li>
-        </ul>
-      </div>
-
-      <div class="lg:col-span-2 grid gap-4 md:gap-5">
-        <div class="fade-up bg-white rounded-2xl border border-emerald-900/10 p-6">
-          <h3 class="font-display font-bold text-base text-emerald-950">Spreadsheet systems</h3>
-          <p class="mt-1.5 text-sm text-emerald-900/70 leading-relaxed">Trackers, calculators, and budgets in Excel or Google Sheets, when a sheet is all you need.</p>
-        </div>
-        <div class="fade-up bg-white rounded-2xl border border-emerald-900/10 p-6">
-          <h3 class="font-display font-bold text-base text-emerald-950">Data cleaning &amp; analysis</h3>
-          <p class="mt-1.5 text-sm text-emerald-900/70 leading-relaxed">Messy exports merged, checked, and turned into something you can decide on.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROJECTS ============ -->
-<section id="work" class="py-20 md:py-28 px-6 lg:px-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="max-w-2xl mb-8 fade-up">
-      <h2 class="font-display font-bold text-3xl md:text-4xl text-emerald-950 leading-tight">Projects</h2>
-      <p class="mt-3 text-emerald-900/65 leading-relaxed">Things I've built, analyzed, and worked on.</p>
-    </div>
-
-    <!-- Tabs -->
-    <div class="tab-row flex items-center gap-2 overflow-x-auto pb-1 mb-10 md:mb-12 fade-up -mx-6 px-6 md:mx-0 md:px-0">
-      <button type="button" data-tab-btn="finance" class="tab-btn px-4 sm:px-5 py-2.5 rounded-full text-sm font-semibold border border-emerald-900/15 text-emerald-900/60 bg-white hover:bg-emerald-900/5 transition-colors">Finance &amp; Accounting</button>
-      <button type="button" data-tab-btn="systems" class="tab-btn px-4 sm:px-5 py-2.5 rounded-full text-sm font-semibold border border-emerald-900/15 text-emerald-900/60 bg-white hover:bg-emerald-900/5 transition-colors">Systems &amp; Technology</button>
-      <button type="button" data-tab-btn="ops" class="tab-btn px-4 sm:px-5 py-2.5 rounded-full text-sm font-semibold border border-emerald-900/15 text-emerald-900/60 bg-white hover:bg-emerald-900/5 transition-colors">Operations &amp; Administration</button>
-    </div>
-
-    <!-- Panel: Finance & Accounting -->
-    <div data-tab-panel="finance" class="tab-panel">
-      <div class="grid sm:grid-cols-2 gap-5">
-        <button type="button" onclick="openGallery([IMG.annual, IMG.balance, IMG.monthly, IMG.settings], ['Transactions','Account Balances','Monthly Report','Settings'])" class="fade-up card-hover text-left bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-6 flex gap-4 items-start">
-          <img src="./img/t-finance.webp" alt="" loading="lazy" class="w-20 h-20 rounded-lg object-cover border border-emerald-900/10 shrink-0">
-          <div>
-            <p class="font-display font-bold text-emerald-950">Personal Finance Tracking System</p>
-            <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mt-1">Google Sheets</p>
-            <p class="text-sm text-emerald-900/65 mt-2 leading-relaxed">One transaction log feeds the balances of 10 accounts and a monthly budget-versus-actual report. Shown with sample data.</p>
-          </div>
-        </button>
-
-        <button type="button" onclick="openGallery([IMG.salesAudit, IMG.salesBefore, IMG.salesAfter, IMG.salesChannel, IMG.salesProduct], ['Data Quality Audit','Raw Source Data (Before)','Cleaned Data (After)','Channel Revenue Analysis','Product Concentration Analysis'])" class="fade-up card-hover text-left bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-6 flex gap-4 items-start">
-          <img src="./img/t-sales.webp" alt="" loading="lazy" class="w-20 h-20 rounded-lg object-cover border border-emerald-900/10 shrink-0">
-          <div>
-            <p class="font-display font-bold text-emerald-950">Sales Data Cleaning &amp; Analysis</p>
-            <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mt-1">Excel</p>
-            <p class="text-sm text-emerald-900/65 mt-2 leading-relaxed">Cleaned two mismatched exports into 400 usable transactions, then found that 2 of 9 products made up 54% of revenue. Practice dataset.</p>
-          </div>
-        </button>
-
-        <button type="button" onclick="openGallery([IMG.insurance], ['Sample Output'])" class="fade-up card-hover text-left bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-6 flex gap-4 items-start">
-          <img src="./img/t-insurance.webp" alt="" loading="lazy" class="w-20 h-20 rounded-lg object-cover border border-emerald-900/10 shrink-0">
-          <div>
-            <p class="font-display font-bold text-emerald-950">Insurance Comparison Calculator</p>
-            <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mt-1">Google Sheets</p>
-            <p class="text-sm text-emerald-900/65 mt-2 leading-relaxed">Pick a plan and enter the person's details; lookup formulas fill in the coverage, own-risk, and premium. Shown with a sample person.</p>
-          </div>
-        </button>
-
-        <div class="fade-up bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-6 flex gap-4 items-start">
-          <div class="w-20 h-20 rounded-lg bg-emerald-900/5 flex items-center justify-center shrink-0">
-            <svg class="w-8 h-8 text-emerald-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
-          </div>
-          <div>
-            <p class="font-display font-bold text-emerald-950">Event Logistics &amp; Guest Tracking</p>
-            <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mt-1">Google Sheets</p>
-            <p class="text-sm text-emerald-900/65 mt-2 leading-relaxed">Guest list of 240+ contacts, 42 of them VIPs, for an ISCA launch event in Jakarta. Checked for duplicates and missing details before the final list went out. Not shown, because it holds guests' personal data.</p>
-          </div>
-        </div>
-
-        <div class="fade-up bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-6 flex gap-4 items-start">
-          <div class="w-20 h-20 rounded-lg bg-emerald-900/5 flex items-center justify-center shrink-0">
-            <svg class="w-8 h-8 text-emerald-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M6 16v-5M11 16V6M16 16v-8M20 16V4" /></svg>
-          </div>
-          <div>
-            <p class="font-display font-bold text-emerald-950">Bank Panel Data Research</p>
-            <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mt-1">Stata &middot; Python</p>
-            <p class="text-sm text-emerald-900/65 mt-2 leading-relaxed">University research on 20 listed Indonesian banks, 2019 to 2024: 120 bank-year records drawn from annual reports and tested with panel regression.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Panel: Systems & Technology -->
-    <div data-tab-panel="systems" class="tab-panel">
-      <!-- Project 01: Yayasan Cahaya Dharma -->
-      <div class="mb-20 md:mb-28">
-        <div class="grid lg:grid-cols-5 gap-8 lg:gap-10 items-start">
-          <div class="lg:col-span-2 lg:sticky lg:top-28">
-            <span class="text-xs font-semibold uppercase tracking-wide text-emerald-700">Main case study &middot; Live since December 2026</span>
-            <h3 class="mt-2 font-display font-bold text-2xl md:text-3xl text-emerald-950">Yayasan Cahaya Dharma</h3>
-            <p class="text-emerald-700 font-semibold mt-1">Community Management Platform</p>
-            <p class="mt-5 text-sm font-semibold text-emerald-950">The problem</p>
-            <p class="mt-1 text-sm text-emerald-900/75 leading-relaxed">Events, duties, and song schedules lived in separate Google Sheets and documents, so planning a year meant checking several files by hand.</p>
-            <p class="mt-5 text-sm font-semibold text-emerald-950">What I built</p>
-            <p class="mt-1 text-sm text-emerald-900/75 leading-relaxed">One members-only web app: sign-up with approval, roles, events and attendance, and a yearly planner that suggests songs and song leaders and warns when someone is booked twice.</p>
-            <p class="mt-5 text-sm font-semibold text-emerald-950">Where it is now</p>
-            <p class="mt-1 text-sm text-emerald-900/75 leading-relaxed">Live on free hosting tiers. The planner covers 176 songs and 132 song leaders, with the 2027 event calendar loaded and Excel export for people who still want a sheet.</p>
-            <p class="mt-5 text-sm font-medium text-emerald-900/80">Next.js &middot; TypeScript &middot; Prisma &middot; PostgreSQL</p>
-            <p class="mt-1 text-xs text-emerald-900/60">I set the requirements and data rules, and build with AI-assisted development.</p>
-            <div class="mt-5 flex flex-wrap gap-2"><span class="text-xs font-medium bg-emerald-900/5 text-emerald-800 px-3 py-1 rounded-full">Approvals</span><span class="text-xs font-medium bg-emerald-900/5 text-emerald-800 px-3 py-1 rounded-full">Role-Based Access</span><span class="text-xs font-medium bg-emerald-900/5 text-emerald-800 px-3 py-1 rounded-full">Planning</span><span class="text-xs font-medium bg-emerald-900/5 text-emerald-800 px-3 py-1 rounded-full">Excel Export</span></div>
-          </div>
-          <div class="lg:col-span-3">
-            <div class="gallery" data-gallery-name="fahuicu"></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 02: Patient & Clinic Management System -->
-      <div>
-        <div class="grid lg:grid-cols-5 gap-8 lg:gap-10 items-start">
-          <div class="lg:col-span-2 lg:sticky lg:top-28">
-            <span class="text-xs font-semibold uppercase tracking-wide text-emerald-700">Project 02</span>
-            <h3 class="mt-2 font-display font-bold text-2xl md:text-3xl text-emerald-950">Patient &amp; Clinic Management System</h3>
-            <p class="mt-4 text-emerald-900/75 leading-relaxed">A practical clinic management system for organizing patient records, appointments, treatment workflows, and operational reporting.</p>
-            <p class="mt-5 text-xs font-semibold uppercase tracking-wide text-emerald-900/40">Technologies</p>
-            <p class="mt-1.5 text-sm font-medium text-emerald-900/80">PHP &middot; MySQL</p>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="text-xs font-medium bg-emerald-900/5 text-emerald-800 px-3 py-1 rounded-full">Patient Records</span>
-              <span class="text-xs font-medium bg-emerald-900/5 text-emerald-800 px-3 py-1 rounded-full">Appointments</span>
-              <span class="text-xs font-medium bg-emerald-900/5 text-emerald-800 px-3 py-1 rounded-full">Treatment</span>
-              <span class="text-xs font-medium bg-emerald-900/5 text-emerald-800 px-3 py-1 rounded-full">Reporting</span>
-            </div>
-            <p class="mt-5 text-xs text-emerald-900/45 leading-relaxed">Names and contact details are hidden in these screenshots.</p>
-          </div>
-          <div class="lg:col-span-3">
-            <div class="gallery" data-gallery-name="patient"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Panel: Operations & Administration -->
-    <div data-tab-panel="ops" class="tab-panel">
-      <div class="grid sm:grid-cols-2 gap-5">
-        <div class="fade-up card-hover bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-6">
-          <div class="w-11 h-11 rounded-xl bg-emerald-900/5 flex items-center justify-center mb-5">
-            <svg class="w-5 h-5 text-emerald-800" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" /></svg>
-          </div>
-          <p class="font-display font-bold text-emerald-950">Event Operations &amp; Stakeholder Tracking</p>
-          <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mt-1">ISCA</p>
-          <p class="text-sm text-emerald-900/65 mt-3 leading-relaxed">Tracked RSVPs, compared vendor quotations, and prepared guarantee letters for the September 2026 launch of the Professional Services Centre in Jakarta.</p>
-        </div>
-
-        <div class="fade-up card-hover bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-6">
-          <div class="w-11 h-11 rounded-xl bg-emerald-900/5 flex items-center justify-center mb-5">
-            <svg class="w-5 h-5 text-emerald-800" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m5.231 13.481L15 17.25m-1.519-2.121L12 17.25m0 0l-1.481-1.941M12 17.25v-6" /></svg>
-          </div>
-          <p class="font-display font-bold text-emerald-950">Administrative Systems &amp; Documentation</p>
-          <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mt-1">Trisakti School of Management</p>
-          <p class="text-sm text-emerald-900/65 mt-3 leading-relaxed">Built SOPs for recurring workflows and restructured file systems to speed up retrieval and document integrity.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ EXPERIENCE ============ -->
-<section id="experience" class="py-20 md:py-24 px-6 lg:px-8 bg-paper">
-  <div class="max-w-6xl mx-auto">
-    <div class="max-w-2xl mb-10 fade-up">
-      <h2 class="font-display font-bold text-2xl md:text-3xl text-emerald-950 leading-tight">Experience</h2>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-6">
-      <div class="fade-up card-hover md:col-span-2 bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-7 md:p-8">
-        <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-          <h3 class="font-display font-bold text-lg text-emerald-950">Assurance Staff (Contract)</h3>
-          <p class="text-sm text-emerald-900/65">December 2026 &ndash; Present</p>
-        </div>
-        <p class="text-emerald-700 font-semibold text-sm mt-1">EY Indonesia</p>
-        <p class="mt-4 text-sm text-emerald-900/75 leading-relaxed max-w-2xl">Working on audit engagements in Jakarta as part of the assurance team.</p>
-      </div>
-
-      <div class="fade-up card-hover bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-7 md:p-8">
-        <h3 class="font-display font-bold text-lg text-emerald-950">Market &amp; Growth Intern</h3>
-        <p class="text-emerald-700 font-semibold text-sm mt-1">Institute of Singapore Chartered Accountants (ISCA) &middot; Aug &ndash; Sep 2026</p>
-        <ul class="mt-5 space-y-2.5 text-sm text-emerald-900/75 leading-relaxed">
-          <li class="flex gap-2.5">
-            <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-            <span>Managed the guest and RSVP tracker for a launch event with 240+ contacts.</span>
-          </li>
-          <li class="flex gap-2.5">
-            <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-            <span>Compared vendor quotations for the event.</span>
-          </li>
-          <li class="flex gap-2.5">
-            <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-            <span>Coordinated event logistics documentation, including guarantee letters and invitations.</span>
-          </li>
-        </ul>
-      </div>
-
-      <div class="fade-up card-hover bg-white rounded-2xl border border-emerald-900/10 shadow-sm p-7 md:p-8">
-        <h3 class="font-display font-bold text-lg text-emerald-950">PR &amp; Partnership Administrative Assistant</h3>
-        <p class="text-emerald-700 font-semibold text-sm mt-1">Trisakti School of Management &middot; 2024 &ndash; 2025</p>
-        <ul class="mt-5 space-y-2.5 text-sm text-emerald-900/75 leading-relaxed">
-          <li class="flex gap-2.5">
-            <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-            <span>Built standard operating procedures for recurring administrative workflows.</span>
-          </li>
-          <li class="flex gap-2.5">
-            <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-            <span>Managed annual report compilation and documentation for institutional record-keeping.</span>
-          </li>
-          <li class="flex gap-2.5">
-            <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-            <span>Restructured file systems to improve retrieval speed and document integrity.</span>
-          </li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Education & Credentials -->
-    <div class="mt-16 fade-up">
-      <p class="text-emerald-700 font-semibold tracking-wide uppercase text-xs mb-6">Education &amp; Credentials</p>
-      <div class="grid sm:grid-cols-2 gap-5">
-        <div class="bg-white rounded-2xl border border-emerald-900/10 p-6">
-          <p class="font-display font-bold text-emerald-950">B.Sc. Accounting</p>
-          <p class="text-sm text-emerald-900/65 mt-1">Trisakti School of Management &middot; Final year</p>
-        </div>
-        <div class="bg-white rounded-2xl border border-emerald-900/10 p-6">
-          <p class="font-display font-bold text-emerald-950">Singapore CA Qualification, Foundation</p>
-          <p class="text-sm text-emerald-900/65 mt-1">Singapore Taxation module &middot; Pass with Merit, August 2026</p>
-        </div>
-        <div class="bg-white rounded-2xl border border-emerald-900/10 p-6">
-          <p class="font-display font-bold text-emerald-950">SAP Financial Accounting course</p>
-          <p class="text-sm text-emerald-900/65 mt-1">AC010, Business Processes in Financial Accounting &middot; SAP University Partnership Program, April 2026</p>
-        </div>
-        <div class="bg-white rounded-2xl border border-emerald-900/10 p-6">
-          <p class="font-display font-bold text-emerald-950">ISCA Global Talent Programme</p>
-          <p class="text-sm text-emerald-900/65 mt-1">Global Finalist, 2026 &middot; 1 of 16</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SKILLS ============ -->
-<section id="skills" class="py-20 md:py-24 px-6 lg:px-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="max-w-2xl mb-10 fade-up">
-      <h2 class="font-display font-bold text-2xl md:text-3xl text-emerald-950 leading-tight">Skills</h2>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
-      <div class="fade-up">
-        <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mb-3">Finance</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Accounting</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Financial Reporting</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Auditing</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Financial Analysis</span>
-        </div>
-      </div>
-      <div class="fade-up">
-        <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mb-3">Data</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Excel</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Google Sheets</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Data Cleaning</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Data Analysis</span>
-        </div>
-      </div>
-      <div class="fade-up">
-        <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mb-3">Systems</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Workflow Design</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Automation</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Database Design</span>
-        </div>
-      </div>
-      <div class="fade-up">
-        <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mb-3">Development</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Next.js</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">TypeScript</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">PHP</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">SQL</span>
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">Prisma</span>
-        </div>
-      </div>
-      <div class="fade-up">
-        <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mb-3">Enterprise</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="badge bg-white border border-emerald-900/10 text-emerald-900 text-sm font-medium px-3.5 py-1.5 rounded-full">SAP FI</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTACT ============ -->
-<section id="contact" class="py-20 md:py-24 px-6 lg:px-8 bg-paper">
-  <div class="max-w-5xl mx-auto">
-    <div class="fade-up relative overflow-hidden rounded-3xl bg-emerald-950 px-8 py-16 md:px-16 md:py-20 text-center">
-      <div class="absolute -top-20 -left-20 w-72 h-72 bg-emerald-700/30 rounded-full blur-3xl"></div>
-      <div class="absolute -bottom-24 -right-16 w-80 h-80 bg-emerald-500/20 rounded-full blur-3xl"></div>
-
-      <div class="relative">
-        <h2 class="font-display font-bold text-3xl md:text-5xl text-cream leading-tight max-w-2xl mx-auto">
-          Want to Talk Systems?
-        </h2>
-        <p class="mt-5 text-emerald-100/70 max-w-xl mx-auto leading-relaxed">
-          I'm not taking on paid projects right now, but I'm happy to talk about how I built these or swap ideas.
-        </p>
-
-        <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=elviaarslne@gmail.com" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-cream text-emerald-950 px-7 py-3.5 rounded-full font-semibold hover:bg-white transition-colors">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
-            Email Me
-          </a>
-          <a href="https://linkedin.com/in/elviaarslne" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-cream/30 text-cream px-7 py-3.5 rounded-full font-semibold hover:bg-white/10 transition-colors">
-            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            LinkedIn
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <footer class="mt-16 text-center text-sm text-emerald-900/50">
-      <p>&copy; <span id="year"></span> Elvia Rosaline Heidy.</p>
-      <p class="mt-2 text-xs">The projects here are my own work and are not connected to my employer.</p>
-    </footer>
-  </div>
-</section>
-
-<!-- ============ EVIDENCE GALLERY MODAL (Finance & Accounting tiles) ============ -->
-<div id="gallery-modal" class="hidden fixed inset-0 z-[60] bg-emerald-950/90 backdrop-blur-sm items-center justify-center p-4 md:p-10">
-  <button type="button" id="gallery-close" aria-label="Close" class="absolute top-4 right-4 md:top-6 md:right-6 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-cream transition-colors">
-    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
-  </button>
-  <div id="gallery-content" class="max-w-3xl w-full max-h-[85vh] overflow-y-auto flex flex-col gap-8 pb-4"></div>
-</div>
-
+<body>
+<div class="side"><a class="nama" href="#home">Elvia Rosaline Heidy<span id="peran"></span></a><nav id="nav" aria-label="Menu"></nav><div class="lang" role="group" aria-label="Language"><button type="button" data-l="id" lang="id" aria-label="Bahasa Indonesia">ID</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button></div></div>
+<main id="m" tabindex="-1"><h1>Finance systems small teams actually use.</h1><p>Dashboards, automated reports, and internal web apps by Elvia Rosaline Heidy.</p></main>
 <script>
-  const IMG = {
-    insurance: "./img/insurance.webp",
-    balance: "./img/finance-balance.webp",
-    monthly: "./img/finance-monthly.webp",
-    annual: "./img/finance-annual.webp",
-    settings: "./img/finance-settings.webp",
-    salesAudit: "./img/sales-audit.webp",
-    salesBefore: "./img/sales-before.webp",
-    salesAfter: "./img/sales-after.webp",
-    salesChannel: "./img/sales-channel.webp",
-    salesProduct: "./img/sales-product.webp"
-  };
-
-  // Mobile menu toggle
-  const menuBtn = document.getElementById('menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const iconOpen = document.getElementById('icon-open');
-  const iconClose = document.getElementById('icon-close');
-  let menuOpen = false;
-
-  function setMenu(open) {
-    menuOpen = open;
-    menuBtn.setAttribute('aria-expanded', String(open));
-    if (open) {
-      mobileMenu.style.maxHeight = mobileMenu.scrollHeight + 'px';
-      mobileMenu.style.opacity = '1';
-      iconOpen.classList.add('hidden');
-      iconClose.classList.remove('hidden');
-    } else {
-      mobileMenu.style.maxHeight = '0px';
-      mobileMenu.style.opacity = '0';
-      iconOpen.classList.remove('hidden');
-      iconClose.classList.add('hidden');
-    }
-  }
-
-  menuBtn.addEventListener('click', () => setMenu(!menuOpen));
-  document.querySelectorAll('#mobile-menu .nav-link').forEach(link => {
-    link.addEventListener('click', () => setMenu(false));
-  });
-
-  // Scroll fade-in animations
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-
-  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-
-  // Footer year
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  // Project tabs: Finance & Accounting / Systems & Technology / Operations & Administration
-  function setActiveTab(tab) {
-    document.querySelectorAll('[data-tab-panel]').forEach(panel => {
-      panel.classList.toggle('active', panel.dataset.tabPanel === tab);
-    });
-    document.querySelectorAll('[data-tab-btn]').forEach(btn => {
-      const isActive = btn.dataset.tabBtn === tab;
-      btn.classList.toggle('bg-emerald-900', isActive);
-      btn.classList.toggle('text-cream', isActive);
-      btn.classList.toggle('border-emerald-900', isActive);
-      btn.classList.toggle('bg-white', !isActive);
-      btn.classList.toggle('text-emerald-900/60', !isActive);
-      btn.classList.toggle('border-emerald-900/15', !isActive);
-      btn.setAttribute('aria-selected', String(isActive));
-    });
-    // Re-trigger fade-up for newly shown panel content
-    document.querySelectorAll(`[data-tab-panel="${tab}"] .fade-up`).forEach(el => {
-      el.classList.add('visible');
-    });
-  }
-
-  document.querySelectorAll('[data-tab-btn]').forEach(btn => {
-    btn.addEventListener('click', () => setActiveTab(btn.dataset.tabBtn));
-  });
-
-  setActiveTab('systems');
-
-  // Evidence gallery modal (Finance & Accounting tiles)
-  const galleryModal = document.getElementById('gallery-modal');
-  const galleryContent = document.getElementById('gallery-content');
-  const galleryClose = document.getElementById('gallery-close');
-
-  function openGallery(images, labels) {
-    galleryContent.innerHTML = '';
-    images.forEach((src, i) => {
-      const wrapper = document.createElement('div');
-      if (labels && labels[i]) {
-        const label = document.createElement('p');
-        label.className = 'text-cream/70 text-sm font-semibold uppercase tracking-wide mb-2';
-        label.textContent = labels[i];
-        wrapper.appendChild(label);
-      }
-      const img = document.createElement('img');
-      img.src = src;
-      img.alt = (labels && labels[i]) ? labels[i] : 'Evidence screenshot';
-      img.className = 'w-full rounded-xl shadow-lg';
-      wrapper.appendChild(img);
-      galleryContent.appendChild(wrapper);
-    });
-    galleryModal.classList.remove('hidden');
-    galleryModal.classList.add('flex');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeGallery() {
-    galleryModal.classList.add('hidden');
-    galleryModal.classList.remove('flex');
-    document.body.style.overflow = '';
-  }
-
-  galleryClose.addEventListener('click', closeGallery);
-  galleryModal.addEventListener('click', (e) => {
-    if (e.target === galleryModal) closeGallery();
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeGallery();
-  });
-
-  // Project galleries: large screenshot, arrows, counter. Works on desktop (click) and mobile (tap + swipe).
-  const PROJECT_GALLERIES = {
-    fahuicu: [
-      { src: "./img/community-dashboard.webp", label: "Member Dashboard" },
-      { src: "./img/community-sheng-ge.webp", label: "2027 Song Planner" },
-      { src: "./img/community-events.webp", label: "Event Planning" },
-      { src: "./img/community-members.webp", label: "Member Approval" }
-    ],
-    patient: [
-      { src: "./img/clinic-appointments.webp", label: "Appointment Management" },
-      { src: "./img/clinic-today.webp", label: "Today's Patients & Treatment" },
-      { src: "./img/clinic-operations.webp", label: "Operational History" },
-      { src: "./img/clinic-patients.webp", label: "Patient Records" },
-      { src: "./img/clinic-record.webp", label: "Medical Record Report" },
-      { src: "./img/clinic-visits.webp", label: "Visit Analytics" }
-    ]
-  };
-
-  function initProjectGallery(container, images) {
-    let index = 0;
-    container.innerHTML = `
-      <div class="gallery-frame relative rounded-2xl overflow-hidden border border-emerald-900/10 shadow-sm">
-        <img class="gal-img w-full h-full object-contain bg-emerald-950 select-none" draggable="false" src="${images[0].src}" alt="${images[0].label}">
-        <button type="button" class="gal-prev gallery-arrow absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-white/90 hover:bg-white text-emerald-900 flex items-center justify-center shadow-md transition-colors" aria-label="Previous screenshot">
-          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
-        </button>
-        <button type="button" class="gal-next gallery-arrow absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-white/90 hover:bg-white text-emerald-900 flex items-center justify-center shadow-md transition-colors" aria-label="Next screenshot">
-          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
-        </button>
-      </div>
-      <div class="flex items-center justify-between mt-3">
-        <p class="gal-caption text-sm font-medium text-emerald-900/70">${images[0].label}</p>
-        <p class="gal-counter text-sm font-mono text-emerald-900/45 tabular-nums"></p>
-      </div>
-    `;
-
-    const imgEl = container.querySelector('.gal-img');
-    const captionEl = container.querySelector('.gal-caption');
-    const counterEl = container.querySelector('.gal-counter');
-    const prevBtn = container.querySelector('.gal-prev');
-    const nextBtn = container.querySelector('.gal-next');
-
-    function pad(n) { return String(n).padStart(2, '0'); }
-
-    function render() {
-      imgEl.src = images[index].src;
-      imgEl.alt = images[index].label;
-      captionEl.textContent = images[index].label;
-      counterEl.textContent = pad(index + 1) + ' / ' + pad(images.length);
-    }
-
-    function go(delta) {
-      index = (index + delta + images.length) % images.length;
-      render();
-    }
-
-    prevBtn.addEventListener('click', () => go(-1));
-    nextBtn.addEventListener('click', () => go(1));
-
-    // Touch swipe support
-    let touchStartX = null;
-    const frame = container.querySelector('.gallery-frame');
-    frame.addEventListener('touchstart', (e) => {
-      touchStartX = e.changedTouches[0].clientX;
-    }, { passive: true });
-    frame.addEventListener('touchend', (e) => {
-      if (touchStartX === null) return;
-      const dx = e.changedTouches[0].clientX - touchStartX;
-      if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
-      touchStartX = null;
-    }, { passive: true });
-
-    render();
-  }
-
-  document.querySelectorAll('.gallery').forEach(el => {
-    const name = el.dataset.galleryName;
-    const images = PROJECT_GALLERIES[name];
-    if (images) initProjectGallery(el, images);
-  });
+{
+const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)];
+let L;try{L=localStorage.getItem('bahasa')}catch{}L=L||(/^(id|ms|jv|su)/.test(navigator.language)?'id':'en');
+const t=(id,en)=>L==='id'?id:en;
+const ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`,PANAH='M5 12h14M13 6l6 6-6 6',BALIK='M19 12H5M11 6l-6 6 6 6';
+const NAV=[['home','Awal','Home','M4 11l8-7 8 7v9H4zM10 20v-6h4v6'],['work','Karya','Work','M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z'],['services','Layanan','Services','M4 7h16M4 12h16M4 17h10'],['experience','Pengalaman','Experience','M4 8h16v11H4zM9 8V5h6v3M4 13h16'],['contact','Kontak','Contact','M4 6h16v12H4zM4 7l8 6 8-6']];
+const P=()=>[
+{s:'toko',demo:'demo/toko/index.html',g:['toko'],n:t('Dashboard toko','Shop dashboard'),r:t('Penjualan, laba, stok, utang, dan PPN tiga toko di satu tempat.','Sales, profit, stock, debts, and VAT for three shops in one place.'),
+ c:t(['Buka Toko harian, lalu pilih cabang','Lihat barang bermargin tipis di Laba, Per merek','Cari satu faktur di menu Faktur'],['Open Toko harian and pick a branch','Find thin margins under Laba, Per merek','Search for an invoice under Faktur']),k:t('Semua nama dan angkanya karangan.','In Indonesian. All names and figures are made up.')},
+{s:'takdir',demo:'demo/takdir/index.html',g:['takdir'],n:'Roda Takdir',r:t('Aplikasi numerologi dan tarot dengan 78 kartu asli tahun 1909.','A numerology and tarot app with the 78 original cards from 1909.'),
+ c:t(['Buka kartu hari ini','Isi nama dan tanggal lahir di Angka','Pilih pola di Tarot, lalu ambil kartunya'],['Open the card of the day','Enter a name and birth date under Angka','Pick a spread under Tarot and draw the cards']),k:t('Yang kamu isi cuma tersimpan di browsermu.','In Indonesian. What you enter stays in your browser.')},
+{s:'community',g:['community-dashboard','community-sheng-ge','community-events','community-members'],n:t('Aplikasi komunitas','Community platform'),r:t('Acara, tugas, dan jadwal setahun untuk Yayasan Cahaya Dharma.','Events, duties, and a yearly planner for Yayasan Cahaya Dharma.'),
+ x:[[t('Masalahnya','The problem'),t('Acara, tugas, dan jadwal lagu tersebar di beberapa Google Sheets dan dokumen.','Events, duties, and song schedules lived in separate Google Sheets and documents.')],[t('Yang saya buat','What I built'),t('Satu web khusus anggota: pendaftaran dengan persetujuan, peran, absensi, dan perencana tahunan yang memberi tahu kalau ada orang yang terjadwal dua kali.','One members-only web app: sign-up with approval, roles, attendance, and a yearly planner that warns when someone is booked twice.')],[t('Sekarang','Where it is now'),t('Online sejak Desember 2026, berisi 176 lagu dan 132 pembawa lagu, dengan ekspor ke Excel.','Live since December 2026 with 176 songs and 132 song leaders, plus Excel export.')]],w:['Next.js','TypeScript','Prisma','PostgreSQL']},
+{s:'clinic',g:['clinic-operations','clinic-appointments','clinic-today','clinic-patients','clinic-record','clinic-visits'],n:t('Sistem klinik','Clinic system'),r:t('Data pasien, janji temu, terapi, dan laporan.','Patient records, appointments, treatment, and reports.'),
+ x:[[t('Isinya','What it does'),t('Mencatat pasien, janji temu, alur terapi, dan laporan operasional di satu sistem.','Keeps patient records, appointments, treatment workflows, and operational reports in one system.')],[t('Privasi','Privacy'),t('Nama dan kontak di gambar ini ditutup.','Names and contact details are hidden in these screenshots.')]],w:['PHP','MySQL']},
+{s:'finance',g:['finance-monthly','finance-annual','finance-balance','finance-settings'],n:t('Pencatat keuangan pribadi','Personal finance tracker'),r:t('Satu catatan transaksi mengisi saldo 10 rekening.','One transaction log feeds the balances of 10 accounts.'),
+ x:[[t('Isinya','What it does'),t('Transaksi dicatat sekali, lalu saldo 10 rekening dan laporan anggaran bulanan terisi sendiri.','Enter a transaction once, and 10 account balances and a monthly budget-versus-actual report fill themselves in.')],[t('Datanya','The data'),t('Yang tampil di sini data contoh.','Shown with sample data.')]],w:['Google Sheets']},
+{s:'sales',g:['sales-product','sales-channel','sales-before','sales-after','sales-audit'],n:t('Analisis penjualan','Sales analysis'),r:t('Dua file berantakan jadi 400 transaksi yang bisa dipakai.','Two mismatched exports turned into 400 usable transactions.'),
+ x:[[t('Yang saya lakukan','What I did'),t('Menggabungkan dan membersihkan dua file ekspor yang formatnya beda.','Merged and cleaned two exports that did not match.')],[t('Yang ketahuan','What it showed'),t('2 dari 9 produk menyumbang 54% pendapatan.','2 of 9 products made up 54% of revenue.')],[t('Datanya','The data'),t('Data latihan.','Practice dataset.')]],w:['Excel']},
+{s:'insurance',g:['insurance'],n:t('Pembanding asuransi','Insurance calculator'),r:t('Pilih paket, isi data orangnya, preminya langsung keluar.','Pick a plan, enter the details, and get the premium.'),
+ x:[[t('Isinya','What it does'),t('Rumus mengisi manfaat, risiko sendiri, dan premi sesuai paket dan umur.','Lookup formulas fill in the coverage, own-risk, and premium.')],[t('Datanya','The data'),t('Yang tampil di sini orang contoh.','Shown with a sample person.')]],w:['Google Sheets']}];
+const jendela=(n,x)=>`<div class="bar"><i></i><i></i><i></i><span>${n}</span></div>${x}`;
+const H={
+home:()=>`<div class="home"><div><h1>${t('Sistem keuangan yang enak dipakai.','Finance systems small teams actually use.')}</h1><p>${t('Saya paham pembukuannya, dan bisa membuatkan webnya: dashboard, laporan otomatis, dan aplikasi untuk usaha kecil.','I know how the books work, and I can build the tool: dashboards, automated reports, and web apps for small businesses.')}</p><div class="row"><a class="b u" href="#work">${t('Lihat karya','View work')}</a><a class="b" href="#contact">${t('Hubungi saya','Get in touch')}</a></div><small>${t('Mahasiswa Akuntansi, Singapore Taxation (SCAQ) lulus dengan Merit','Accounting student, Singapore Taxation (SCAQ) Pass with Merit')}</small></div><a class="win" href="#work/toko">${jendela(t('Dashboard toko','Shop dashboard'),`<img src="img/toko.webp" width="1200" height="750" alt="${t('Dashboard toko dengan data contoh','Shop dashboard with sample data')}"><div class="ov"><span class="b">${t('Masuk dan coba','Step inside')}${ic(PANAH)}</span></div>`)}</a></div>`,
+work:()=>{const A=P(),d=S.w==='gambar'?1:0;return `<div class="kep"><h1>${t('Karya','Work')}</h1><p>${d?t('Dibuka lewat gambar, karena isinya data orang atau file spreadsheet.','Shown as pictures, because they hold private data or are spreadsheets.'):t('Dua web ini bisa kamu masuki dan klik langsung di sini.','You can step into these two and click around right here.')}</p></div><div class="tb" role="group"><button type="button" data-w="coba" aria-pressed="${!d}">${t('Bisa dicoba','Try it live')}</button><button type="button" data-w="gambar" aria-pressed="${!!d}">${t('Proyek lain','Other projects')}</button></div><div class="gr ${d?'pj':''}" ${d?'':'style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));max-width:1000px"'}>${A.filter(x=>!x.demo===!!d).map(x=>`<a class="pr" href="#work/${x.s}"><figure><img src="img/${x.g[0]}.webp" alt="" loading="lazy"></figure><div><h2>${x.n}</h2><p>${x.r}</p>${x.demo?`<span class="b u" style="margin-top:16px">${t('Masuk dan coba','Step inside')}${ic(PANAH)}</span>`:''}</div></a>`).join('')}</div>`},
+services:()=>`<div class="kep"><h1>${t('Layanan','Services')}</h1><p>${t('Tiga hal yang saya kerjakan, dari yang paling sering.','Three things I do, starting with the main one.')}</p></div><div class="gr">${[[t('Sistem untuk usaha','Business systems'),t('Untuk yang sudah kewalahan pakai spreadsheet.','For teams that have outgrown their spreadsheets.'),t(['Dashboard penjualan, stok, dan utang','Laporan yang terisi sendiri','Aplikasi dengan akses per orang','Data lama bisa dipindah, dan bisa ekspor ke Excel'],['Dashboards for sales, stock, and debts','Reports that fill themselves in','Apps with roles and approvals','Import from old sheets, export to Excel'])],[t('Website usaha','Business websites'),t('Biar calon pembeli cepat paham kamu jual apa.','So buyers quickly see what you sell.'),t(['Company profile','Katalog produk','Rapi di HP dan laptop'],['Company profile','Product catalogue','Works on phone and laptop'])],[t('Spreadsheet dan data','Spreadsheets and data'),t('Kalau sheet saja sudah cukup.','When a sheet is all you need.'),t(['Pencatat dan anggaran','Kalkulator','Data berantakan digabung dan dirapikan'],['Trackers and budgets','Calculators','Messy exports merged and cleaned'])]].map((x,i)=>`<div class="kt ${i?'':'g'}"><h2>${x[0]}</h2><p>${x[1]}</p><ul>${x[2].map(z=>`<li>${z}</li>`).join('')}</ul></div>`).join('')}</div><div class="row" style="margin-top:24px"><a class="b u" href="#contact">${t('Ceritakan kebutuhanmu','Tell me what you need')}</a></div>`,
+experience:()=>{const T=[t('Kerja','Work'),t('Pendidikan','Education'),t('Keahlian','Skills')],k=S.e||0;const K=[[t('Desember 2026 sampai sekarang','December 2026 to present'),t('Assurance Staff (kontrak)','Assurance Staff (contract)'),'EY Indonesia',t('Ikut mengerjakan audit di Jakarta sebagai bagian dari tim assurance.','Working on audit engagements in Jakarta as part of the assurance team.')],[t('Agustus sampai September 2026','August to September 2026'),'Market & Growth Intern','Institute of Singapore Chartered Accountants (ISCA)',t('Mengurus daftar tamu 240+ kontak, perbandingan harga vendor, dan surat untuk acara peluncuran di Jakarta.','Managed a guest tracker of 240+ contacts, vendor quotations, and letters for a launch event in Jakarta.')],[t('2024 sampai 2025','2024 to 2025'),'PR & Partnership Administrative Assistant','Trisakti School of Management',t('Membuat SOP, menyusun laporan tahunan, dan merapikan sistem file.','Built SOPs, compiled annual reports, and restructured the file system.')]],E=[[t('Tahun terakhir','Final year'),t('S1 Akuntansi','B.Sc. Accounting'),'Trisakti School of Management',''],[t('Agustus 2026','August 2026'),'Singapore CA Qualification, Foundation',t('Singapore Taxation, lulus dengan Merit','Singapore Taxation, Pass with Merit'),''],[t('April 2026','April 2026'),t('Kursus SAP Financial Accounting','SAP Financial Accounting course'),'AC010, SAP University Partnership Program',''],['2026','ISCA Global Talent Programme',t('Finalis global, 1 dari 16','Global finalist, 1 of 16'),'']];
+return `<div class="kep"><h1>${t('Pengalaman','Experience')}</h1></div><div class="tb" role="group">${T.map((x,i)=>`<button type="button" data-e="${i}" aria-pressed="${i===k}">${x}</button>`).join('')}</div>${k<2?`<div class="jl">${[K,E][k].map(x=>`<div class="kt"><p>${x[0]}</p><div><h2>${x[1]}</h2><p>${x[2]}</p>${x[3]?`<p style="margin-top:10px;color:var(--ink)">${x[3]}</p>`:''}</div></div>`).join('')}</div>`:`<div class="dua">${[[t('Keuangan','Finance'),[t('Akuntansi','Accounting'),t('Laporan keuangan','Financial reporting'),'Audit',t('Analisis keuangan','Financial analysis'),'SAP FI']],['Data',['Excel','Google Sheets',t('Merapikan data','Data cleaning'),'Stata','Python']],[t('Sistem','Systems'),[t('Rancang alur kerja','Workflow design'),t('Otomatisasi','Automation'),t('Rancang database','Database design')]],[t('Pengembangan','Development'),['Next.js','TypeScript','PHP','SQL','Prisma']]].map(x=>`<div class="kt"><h2>${x[0]}</h2><div class="chips" style="margin-top:12px">${x[1].map(z=>`<span>${z}</span>`).join('')}</div></div>`).join('')}</div>`}`},
+contact:()=>`<div class="kep"><h1>${t('Ceritakan kebutuhanmu','Tell me what you need')}</h1><p>${t('Cukup tulis tiga hal ini, saya balas dengan pertanyaan atau perkiraan harga.','Just write these three things, and I will reply with questions or a price estimate.')}</p></div><div class="dua"><div class="kt"><h2>${t('Yang perlu ditulis','What to include')}</h2><ul>${t(['Usahamu di bidang apa','Bagian mana yang sekarang paling repot','Kapan mau dipakai'],['What your business does','What takes the most time right now','When you need it']).map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="kt g"><h2>Email</h2><p>elviaarslne@gmail.com</p><div class="row" style="margin-top:22px"><a class="b" style="color:#0d3a2b;background:#fff" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&fs=1&to=elviaarslne@gmail.com">${t('Tulis email','Write an email')}</a><a class="b" style="background:#ffffff1f;color:#fff;box-shadow:none" target="_blank" rel="noopener" href="https://linkedin.com/in/elviaarslne">LinkedIn</a></div></div></div><footer><p>${t('Semua proyek di sini karya saya sendiri, dibuat dengan bantuan AI, dan tidak terkait dengan tempat kerja saya.','The projects here are my own work, built with AI-assisted development, and are not connected to my employer.')}</p></footer>`};
+const S={w:'coba',e:0,hp:false};
+const proyek=x=>{const bk=`<a class="back" href="#work">${ic(BALIK).replace('<svg','<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"')}${t('Semua karya','All work')}</a>`;
+if(x.demo)return `<div class="dk"><div>${bk}<h1>${x.n}</h1></div><div class="row"><div class="tb" role="group"><button type="button" data-hp="0" aria-pressed="${!S.hp}">Laptop</button><button type="button" data-hp="1" aria-pressed="${S.hp}">${t('HP','Phone')}</button></div><a class="b u" href="${x.demo}" target="_blank" rel="noopener">${t('Layar penuh','Full screen')}</a></div></div><div class="demo ${S.hp?'hp':''}"><div class="win">${jendela(x.n,`<div class="isi"><iframe src="${x.demo}" title="${x.n}"></iframe></div>`)}</div></div><div class="coba"><b>${t('Coba ini:','Try this:')}</b>${x.c.map(z=>`<span>${z}</span>`).join('')}</div><p class="k" style="font-size:14px;margin-top:4px">${x.k}</p>`;
+return `<div class="kep" style="margin-bottom:20px">${bk}<h1>${x.n}</h1></div><div class="ks"><div><div class="big"><img id="bg" src="img/${x.g[0]}.webp" alt="${x.n}"></div>${x.g.length>1?`<div class="th" role="group" aria-label="${t('Gambar','Pictures')}">${x.g.map((g,i)=>`<button type="button" data-g="${g}" aria-pressed="${!i}" aria-label="${t('Gambar','Picture')} ${i+1}"><img src="img/${g}.webp" alt=""></button>`).join('')}</div>`:''}</div><div class="tx">${x.x.map(([a,b])=>`<h3>${a}</h3><p>${b}</p>`).join('')}<div class="chips">${x.w.map(z=>`<span>${z}</span>`).join('')}</div></div></div>`};
+const ukur=()=>{const f=$('.demo iframe');if(!f)return;const o=f.parentNode,w=o.clientWidth,h=o.clientHeight,W=S.hp||w<620?Math.min(w,390):1280,z=w/W;f.style.width=W+'px';f.style.height=h/z+'px';f.style.transform=`scale(${z})`};
+const buka=fokus=>{const [h,s]=location.hash.slice(1).split('/'),k=H[h]?h:'home',x=s&&P().find(p=>p.s===s);document.documentElement.lang=L;$('#peran').textContent=t('Akuntansi dan sistem','Accounting and systems');
+$('#nav').innerHTML=NAV.map(([a,i,e,d])=>`<a href="#${a}" ${a===k?'aria-current="page"':''}>${ic(d)}${t(i,e)}</a>`).join('');$$('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+$('#m').innerHTML=k==='work'&&x?proyek(x):H[k]();document.title=(k==='home'?'':(x?x.n:t(...NAV.find(n=>n[0]===k).slice(1,3)))+' | ')+'Elvia Rosaline Heidy';ukur();if(fokus){scrollTo(0,0);$('#m').focus({preventScroll:true})}};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.l){L=d.l;try{localStorage.setItem('bahasa',L)}catch{}buka()}else if(d.w){S.w=d.w;buka()}else if(d.e){S.e=+d.e;buka()}else if(d.hp){S.hp=d.hp==='1';$$('[data-hp]').forEach(z=>z.setAttribute('aria-pressed',z===b));$('.demo').classList.toggle('hp',S.hp);ukur()}else if(d.g){$('#bg').src='img/'+d.g+'.webp';$$('[data-g]').forEach(z=>z.setAttribute('aria-pressed',z===b))}});
+addEventListener('hashchange',()=>buka(true));addEventListener('resize',ukur);buka();
+}
 </script>
-
 </body>
 </html>
